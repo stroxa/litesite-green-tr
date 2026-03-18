@@ -1,0 +1,7 @@
+{
+  "title": "Tantunici | Geleneksel Lezzetler",
+  "description": "Tantunici, Mersin usulü taze tantunileri ekmek arası ve dürüm olarak kapınıza kadar ulaştırıyor.",
+  "keywords": "tantunici, tantuni, et tantuni, tavuk tantuni, dürüm, ekmek arası tantuni, Mersin tantuni",
+  "priority": 1.0,
+  "partials": ["hero:headerHero", "product-cards"]
+}

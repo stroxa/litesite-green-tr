@@ -1,0 +1,33 @@
+{
+  "name": "Tantunici",
+  "legalName": "Tantunici Gıda ve Yemek Hizmetleri",
+  "address": [
+    "Adres Satırı 1",
+    "İlçe İstanbul"
+  ],
+  "map": "#",
+  "phone": "+90 212 000 00 00",
+  "email": "siparis@tantunici.com",
+  "instagram": "#",
+  "facebook": "#",
+  "linkedin": "#",
+  "whatsapp": "+90 532 000 00 00",
+  "telegram": "@tantunici",
+  "slogan": "Gerçek tantuni lezzetleri, taze malzemeler.",
+  "description": "Tantunici, geleneksel yöntemlerle hazırlanan tantuni lezzetlerini sizinle buluşturuyor.",
+
+  "currency": "TRY",
+  "currencySymbol": "₺",
+  "priceValidUntilDays": 30,
+
+  "brand": "Tantunici",
+
+  "manufacturer": {
+    "name": "Tantunici Gıda ve Yemek Hizmetleri",
+    "identifier": "TR34-0005",
+    "phone": "+902120000000",
+    "address": "Adres Satırı 1",
+    "city": "İstanbul",
+    "country": "TR"
+  }
+}

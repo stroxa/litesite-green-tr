@@ -1,0 +1,24 @@
+{
+  "id": "t6",
+  "name": "Yoğurtlu Tavuk Tantuni",
+  "url": "yogurtlu-tavuk-tantuni",
+  "images": ["yogurtlu-tavuk-tantuni.webp"],
+  "price": 300,
+  "weight": { "value": 100, "unit": "g" },
+  "category": { "name": "Tantuniler", "url": "tantuniler" },
+  "shortDesc": "Yoğurtlu tavuk tantuni 100 gr tavuk eti ile hazırlanır ve özel yoğurt sosu ile zenginleştirilir. Hafif ve ferahlatıcı bir tantuni seçeneğidir.",
+  "metaDesc": "100 gr tavuk tantuni; özel yoğurt sosu, sumaklı soğan, maydanoz ve küp domates ile lavaş arasında servis edilir.",
+  "keywords": "yoğurtlu tavuk tantuni, tavuk tantuni, dana tantuni, soslu tantuni, porsiyon tantuni",
+  "longDesc": [
+    "100 gr tavuk eti ile hazırlanır.",
+    "Özel yoğurt sosu ile servis edilir.",
+    "Sumaklı soğan, maydanoz ve küp domates eşlik eder.",
+    "Tavuk eti ince kıyılarak sacda pişirilir.",
+    "Yoğurt sosu hazırlanarak eklenir.",
+    "Sıcak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "100 g", "type": "spec" }
+  ],
+  "aggregateRating": { "ratingValue": "5", "reviewCount": "3", "bestRating": "5", "worstRating": "1" }
+}

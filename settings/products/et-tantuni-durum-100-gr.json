@@ -1,0 +1,24 @@
+{
+  "id": "t1",
+  "name": "Et Tantuni Dürüm (100 gr.)",
+  "url": "et-tantuni-durum-100-gr",
+  "images": ["et-tantuni-durum-100-gr.webp"],
+  "price": 400,
+  "weight": { "value": 100, "unit": "g" },
+  "category": { "name": "Tantuniler", "url": "tantuniler" },
+  "shortDesc": "Geleneksel et tantuni 100 gr dana eti ile hazırlanır ve lavaşa sarılarak sunulur. Sumaklı soğan, taze maydanoz ve küp domates eşlik eder. Pratik ve lezzetli bir dürüm seçeneğidir.",
+  "metaDesc": "100 gr et tantuni; sumaklı soğan, maydanoz ve küp domates ile lavaşa sarılarak servis edilir.",
+  "keywords": "et tantuni, lavaş tantuni, Mersin tantuni, tantuni dürüm, geleneksel tantuni",
+  "longDesc": [
+    "100 gr dana eti ile hazırlanır.",
+    "Sumaklı soğan, maydanoz ve küp domates ile servis edilir.",
+    "Lavaşa sarılarak servis edilir",
+    "Dana eti ince kıyılarak sacda pişirilir.",
+    "Lavaşa sarılarak hazırlanır.",
+    "Sıcak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "100 g", "type": "spec" }
+  ],
+  "aggregateRating": { "ratingValue": "5", "reviewCount": "3", "bestRating": "5", "worstRating": "1" }
+}

@@ -1,0 +1,71 @@
+{
+  "domain": "https://tantunici.com",
+  "cachePrefix": "tantunici",
+  "lang": "tr",
+  "langSwitch": [
+    { "label": "TR", "url": "https://tr.dev.template.litesite.anatolia.solutions", "lang": "tr" },
+    { "label": "EN", "url": "https://en.dev.template.litesite.anatolia.solutions", "lang": "en" },
+    { "label": "AR", "url": "https://ar.dev.template.litesite.anatolia.solutions", "lang": "ar" }
+  ],
+  "rootPages": ["index", "404"],
+  "pagesDir": "pages",
+  "productsDir": "products",
+  "isCategoryCollapsable": true,
+  "productSections": [
+    { "key": "tantuniler", "label": "Tantuniler" },
+    { "key": "icecekler",  "label": "İçecekler"  }
+  ],
+
+  "offlineWarning": "İnternet'e erişilemiyor, lütfen bağlantınızı kontrol ediniz.",
+  "taxIncluded": "KDV Dahil",
+  "basketWarning": "Ürünlerinizi sepete ekledikten sonra,<br/>'WhatsApp'tan Siparişini İlet' butonuna tıklayarak<br/>siparişinizi ve adres bilgilerinizi tarafımıza iletebilir,<br/>alışverişinizi kolayca tamamlayabilirsiniz.",
+  "whatsAppWarning": "WhatsApp kullanmıyorsanız,<br/>sipariş ve sorularınız için bize siparis@tantunici.com adresimizden ulaşabilirsiniz.",
+  "shippingWarning": "Yakın çevredeki siparişlerde teslimat ücretsizdir.",
+
+  "headerHero": {
+    "img": "hero-header.webp",
+    "text": [
+      "Taze tantuniler gerçek lezzetler.",
+      ""
+    ]
+  },
+
+  "assets": {
+    "css": ["css/base.css", "css/layout.css",
+            "css/page.css", "css/product.css", "css/basket.css"],
+    "js": ["js/lazy.js", "js/off.js", "js/menu.js", "js/helper.js", "js/basket.js"],
+    "cssOutput": "site.css",
+    "jsOutput": "site.js"
+  },
+
+  "labels": {
+    "pages": "Sayfalar",
+    "products": "Menü",
+    "address": "Adres",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "showOnMap": "Haritada Göster",
+    "productDescTab": "Açıklama",
+    "productSpecsTab": "Özellikler",
+    "addToBasket": "Sepete Ekle",
+    "emptyBasket": "Sepetinizde henüz ürün yok",
+    "productsLinkText": "Menümüz",
+    "emptyBasketDesc": "sayfasını ziyaret ederek beğendiğiniz ürünleri sepetinize ekleyebilirsiniz.",
+    "basket": "Sepet",
+    "myBasket": "Sepetim",
+    "itemSuffix": "ürün",
+    "for": "için",
+    "openBasket": "Sepeti Aç",
+    "closeBasket": "Sepeti Kapat",
+    "subtotal": "Ara Toplam",
+    "shipping": "Teslimat",
+    "freeShipping": "Ücretsiz",
+    "total": "Toplam",
+    "delete": "Sil",
+    "unit": "Adet",
+    "whatsAppOrder": "WhatsApp'tan Siparişini İlet",
+    "whatsAppGreeting": "Merhaba, sipariş vermek istiyorum:",
+    "telegramOrder": "Telegram'dan Siparişini İlet",
+    "telegramGreeting": "Merhaba, sipariş vermek istiyorum:"
+  }
+}

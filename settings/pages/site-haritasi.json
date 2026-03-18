@@ -1,0 +1,8 @@
+{
+  "title": "Site Haritası | Tantunici",
+  "description": "Tantunici web sitesinin tüm sayfalarını ve menü öğelerini listeleyen site haritası.",
+  "keywords": "tantunici site haritası",
+  "showOnFooter": true,
+  "isSiteMap": true,
+  "partials": ["article-header", "sitemap-list", "article-footer"]
+}

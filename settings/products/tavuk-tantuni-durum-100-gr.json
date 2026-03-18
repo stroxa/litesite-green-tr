@@ -1,0 +1,24 @@
+{
+  "id": "t4",
+  "name": "Tavuk Tantuni Dürüm (100 gr.)",
+  "url": "tavuk-tantuni-durum-100-gr",
+  "images": ["tavuk-tantuni-durum-100-gr.webp"],
+  "price": 250,
+  "weight": { "value": 100, "unit": "g" },
+  "category": { "name": "Tantuniler", "url": "tantuniler" },
+  "shortDesc": "Mersin usulü tavuk tantuni 100 gr olarak hazırlanır. Sumaklı soğan, taze maydanoz ve küp domates ile lavaşa sarılır. Hafif ve kolay tüketilen dürüm seçeneğidir.",
+  "metaDesc": "100 gr tavuk tantuni; sumaklı soğan, maydanoz ve küp domates ile lavaşa sarılarak servis edilir.",
+  "keywords": "tavuk tantuni dürüm, lavaş tantuni, Mersin tantuni, hafif dürüm, pratik dürüm",
+  "longDesc": [
+    "100 gr tavuk tantuni kullanılır.",
+    "Sumaklı soğan, maydanoz ve domates eklenir.",
+    "Lavaş ekmeği ile dürüm yapılır.",
+    "Tavuk eti ince doğranarak tavada pişirilir.",
+    "Baharatlarla harmanlanır.",
+    "Lavaşa sarılarak sıcak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "100 g", "type": "spec" }
+  ],
+  "aggregateRating": { "ratingValue": "5", "reviewCount": "3", "bestRating": "5", "worstRating": "1" }
+}
